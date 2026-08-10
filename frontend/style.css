@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eef2f7;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: flex-start;
+
+    padding-top: 60px;
+}
+
+.container {
+    width: 600px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    text-align: center;
+
+    margin-bottom: 25px;
+
+    color: #333;
+}
+
+#title {
+    width: 100%;
+
+    padding: 12px;
+
+    font-size: 16px;
+
+    border: 1px solid #aaa;
+
+    border-radius: 6px;
+
+    outline: none;
+}
+
+#title:focus {
+    border-color: #007bff;
+}
+
+.top-buttons {
+    text-align: center;
+
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 20px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    margin: 5px;
+}
+
+.submit {
+    background: #28a745;
+
+    color: white;
+}
+
+.display {
+    background: #007bff;
+
+    color: white;
+}
+
+.update {
+    background: #ffc107;
+
+    color: black;
+}
+
+.delete {
+    background: #dc3545;
+
+    color: white;
+}
+
+
+/* Note */
+
+.note {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding: 15px;
+
+    margin-top: 15px;
+
+    background: #f8f9fa;
+
+    border: 1px solid #ddd;
+
+    border-radius: 8px;
+}
+
+.note-title {
+    flex: 1;
+
+    font-size: 17px;
+
+    color: #333;
+
+    word-break: break-word;
+}
+
+.note-buttons {
+    display: flex;
+
+    gap: 5px;
+}
